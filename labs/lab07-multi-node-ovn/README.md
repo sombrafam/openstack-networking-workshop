@@ -336,11 +336,8 @@ the physical network between hypervisors.
 ### 4.1 One command
 
 **Requirements:** LXD (`sudo snap install lxd && sudo lxd init --auto`), your
-user in the `lxd` group, and `/dev/kvm`. The two hosts are real **VMs**, not
-containers, because each one needs its own kernel: its own OVS datapath, its
-own conntrack table, and its own Geneve device.
-
-On your laptop in a checkout of this repository run:
+user in the `lxd` group, and `/dev/kvm`. On your laptop in a checkout of this
+repository run:
 
 ```bash
 ./labs/lab07-multi-node-ovn/env/ovnlab.sh up
