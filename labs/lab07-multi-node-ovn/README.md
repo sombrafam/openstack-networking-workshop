@@ -335,13 +335,7 @@ the physical network between hypervisors.
 
 ### 4.1 One command
 
-On your laptop (not inside a VM), run:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/canonical/openstack-networking-workshop/main/labs/lab07-multi-node-ovn/env/ovnlab.sh | bash
-```
-
-or, from a checkout of this repository:
+On your laptop in a checkout of this repository run:
 
 ```bash
 ./labs/lab07-multi-node-ovn/env/ovnlab.sh up
