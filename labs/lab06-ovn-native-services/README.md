@@ -37,7 +37,7 @@ By the end of this lab you will be able to:
 
 **Part C — ACLs & Port Groups**
 
-- Explain why ACLs attached to a **switch** do not model security groups.
+- Explain why ACLs attached to a **switch** do40 not model security groups.
 - Build the Neutron security-group model: a **default-deny** port group, one
   **port group per security group**, and **stateful** (`allow-related`) ACLs.
 - Use the auto-generated `$pg_<name>_ip4` address sets as **remote groups**.
