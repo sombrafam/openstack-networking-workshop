@@ -335,6 +335,11 @@ the physical network between hypervisors.
 
 ### 4.1 One command
 
+**Requirements:** LXD (`sudo snap install lxd && sudo lxd init --auto`), your
+user in the `lxd` group, and `/dev/kvm`. The two hosts are real **VMs**, not
+containers, because each one needs its own kernel: its own OVS datapath, its
+own conntrack table, and its own Geneve device.
+
 On your laptop in a checkout of this repository run:
 
 ```bash
@@ -345,11 +350,6 @@ The first run downloads the Ubuntu VM image (~600 MB) and the OVN packages,
 which takes about 2–5 minutes depending on your connection. The image is kept 
 in LXD's local store, so later runs skip the download. Running it again is
 safe; it only creates what's missing.
-
-**Requirements:** LXD (`sudo snap install lxd && sudo lxd init --auto`), your
-user in the `lxd` group, and `/dev/kvm`. The two hosts are real **VMs**, not
-containers, because each one needs its own kernel: its own OVS datapath, its
-own conntrack table, and its own Geneve device.
 
 When it finishes you'll see both chassis, their port bindings, and the
 addresses each namespace got from DHCP.
